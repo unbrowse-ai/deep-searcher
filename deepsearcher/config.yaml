@@ -124,24 +124,9 @@ provide_settings:
 
 
   web_crawler:
-    provider: "FireCrawlCrawler"
-    config: {}
-
-    # provider: "Crawl4AICrawler"
-    # config: # Uncomment to custom browser configuration for Crawl4AI
-    #   browser_config:
-    #     headless: false
-    #     proxy: "http://127.0.0.1:7890"
-    #     chrome_channel: "chrome"
-    #     verbose: true
-    #     viewport_width: 800
-    #     viewport_height: 600
-    
-    #    provider: "JinaCrawler"
-    #    config: {}
-
-    #    provider: "DoclingCrawler"
-    #    config: {}
+    provider: "UnbrowseCrawler"
+    config:
+      node_url: "http://127.0.0.1:7788"
 
   vector_db:
     provider: "Milvus"

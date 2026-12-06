@@ -1,0 +1,26 @@
+{
+  "claim": "UnbrowseCrawler crawls a real site through local unbrowse-node and returns non-empty Document objects",
+  "test": [
+    "python3.12",
+    ".contracts/regressions/check_live_e2e.py"
+  ],
+  "requires": [
+    "deepsearcher-unbrowse-source"
+  ],
+  "uses_evidence_from": [
+    "deepsearcher-unbrowse-source"
+  ],
+  "inputs": [
+    "deepsearcher/loader/web_crawler/**"
+  ],
+  "role": "execution",
+  "against": "0cf95d1f",
+  "verifier_inputs": [
+    ".contracts/regressions/check_live_e2e.py"
+  ],
+  "qualified": {
+    "at": "2026-12-06T14:11:44.064186+00:00",
+    "by": "pre-work",
+    "exit": 1
+  }
+}

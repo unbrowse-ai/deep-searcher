@@ -6,7 +6,6 @@ requires-python = ">=3.10"
 dependencies = [
     "argparse>=1.4.0",
     "fastapi>=0.115.12",
-    "firecrawl-py>=2.5.3",
     "ibm-watsonx-ai>=1.3.0",
     "langchain-text-splitters>=0.3.8",
     "numpy>=1.26.4",
@@ -58,7 +57,6 @@ all = [
     "qdrant-client>=1.14.2",
     "docling>=2.15.1",
     "docling-core>=2.30.0",
-    "crawl4ai>=0.6.2",
     "sentence-transformers>=4.1.0",
     "ibm-watsonx-ai>=1.3.0"
 ]
@@ -101,9 +99,6 @@ qdrant = [
 docling = [
     "docling>=2.15.1",
     "docling-core>=2.30.0",
-]
-crawl4ai = [
-    "crawl4ai>=0.6.2",
 ]
 
 sentence-transformers = [

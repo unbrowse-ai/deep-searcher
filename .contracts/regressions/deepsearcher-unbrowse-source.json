@@ -1,0 +1,25 @@
+{
+  "claim": "Zero legacy crawlers or refs in deep-searcher, UnbrowseCrawler sole default, vendored SDK & governance present",
+  "test": [
+    "python3",
+    ".contracts/regressions/check_unbrowse_only.py"
+  ],
+  "inputs": [
+    "deepsearcher/loader/web_crawler/**",
+    "deepsearcher/config.yaml",
+    "pyproject.toml",
+    "env.example",
+    "AGENTS.md",
+    ".github/workflows/main-source-guard.yml"
+  ],
+  "role": "source",
+  "against": "0cf95d1f",
+  "verifier_inputs": [
+    ".contracts/regressions/check_unbrowse_only.py"
+  ],
+  "qualified": {
+    "at": "2026-12-06T14:11:43.633219+00:00",
+    "by": "pre-work",
+    "exit": 1
+  }
+}
