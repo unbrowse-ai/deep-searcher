@@ -1,3 +1,5 @@
+> **Fork of [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) (Apache-2.0).** Not affiliated with the original authors. FireCrawl, Crawl4AI, Jina, and Docling web crawlers have been removed — web crawling uses `UnbrowseCrawler` exclusively via a local [Unbrowse](https://unbrowse.ai) node (`http://127.0.0.1:7788`) and the vendored zero-dependency `unbrowse` Python SDK.
+
 ![DeepSearcher](./assets/pic/logo.png)
 
 <div align="center">
